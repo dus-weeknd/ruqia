@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ruqia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Slide 1: Cover -->
+        <section class="slide active" id="slide-1">
+            <div class="image-container">
+                <img src="sania.jpg" alt="Ruqia" class="profile-img">
+                <div class="overlay-gradient"></div>
+            </div>
+            <div class="content-box bottom">
+                <h1 class="title fade-in-up delay-1">Happy Birthday<br><span class="highlight">Ruqia</span> 🕊</h1>
+                <p class="subtitle fade-in-up delay-2">26 November</p>
+                <button class="btn-next fade-in-up delay-3" onclick="nextSlide(1)">Make a Wish ✨</button>
+            </div>
+        </section>
+
+        <!-- Slide 2: Message -->
+        <section class="slide" id="slide-2">
+            <div class="content-box center">
+                <p class="message-text fade-in-up delay-1">
+                    "Aaj apka din h, aur honestly jitni <span class="accent">simple</span> aur <span
+                        class="accent">silent</span> tarike se aap logon ki life me value add krti ho na, wo shayad aap
+                    khud bhi realize nhi krte."
+                </p>
+                <p class="message-text small fade-in-up delay-2">
+                    "Mai jyada perfect nhi tha, galtiya bhi hui hongi, par dil se ye hi wish h ki apka aaj ka
+                    din aur aane wala saal dono bohot accha jaye, Inshallah ❤‍🩹"
+                </p>
+                <button class="btn-next fade-in-up delay-3" onclick="nextSlide(2)">Continue 🤍</button>
+            </div>
+        </section>
+
+        <!-- Slide 3: Finale -->
+        <section class="slide" id="slide-3">
+            <div class="content-box center">
+                <h2 class="final-title fade-in-up delay-1">Healthy raho,<br>Safe raho.</h2>
+                <p class="message-text fade-in-up delay-2">
+                    Apne dreams ko serious lena, aap genuinely deserve karti ho best cheezein.
+                </p>
+                <div class="divider fade-in-up delay-3"></div>
+                <p class="final-wish fade-in-up delay-3">Once again, happy birthday Ruqiaaa.<br>Khush rehna hamesha. 🎉
+                </p>
+                <button class="btn-restart fade-in-up delay-4" onclick="restart()">Replay ↺</button>
+            </div>
+            <canvas id="confetti-canvas"></canvas>
+        </section>
+
+        <div class="progress-indicators">
+            <div class="dot active" id="dot-1"></div>
+            <div class="dot" id="dot-2"></div>
+            <div class="dot" id="dot-3"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
